@@ -117,7 +117,7 @@ Starting from a pre-verified general fallback kernel `p_fb`, KernelBridge partit
   <p>
     <sub>
       <strong>Roofline-guided parallel divide-and-conquer search.</strong>
-      (a) Divide via 6D static workload fingerprint <code>φ_w(w)</code>; (b) Conquer via parallel bucket loops with live profiling diagnosis <code>φ_p</code> and dynamic Split/Merge; (c) Combine via lightweight shape router <code>R(w)</code> and safe fallback <code>p_fb</code> (note: <code>1.57× Long</code> aggregates all 13 Bandwidth + Long workloads, reported separately as <code>1.59×</code> BW and <code>1.56×</code> Long in the table below).
+      (a) Divide via 6D static workload fingerprint <code>φ_w(w)</code>; (b) Conquer via parallel bucket loops with live profiling diagnosis <code>φ_p</code> and dynamic Split/Merge; (c) Combine via lightweight shape router <code>R(w)</code> and safe fallback <code>p_fb</code> (<code>1.57×</code> across the 13 BW+Long workloads, broken down into <code>1.59×</code> BW and <code>1.56×</code> Long below).
     </sub>
   </p>
 </div>
@@ -150,7 +150,7 @@ Because optimization rules are indexed by physical hardware bottlenecks rather t
   <p>
     <sub>
       <strong>Multi-layer anatomy and cross-operator transfer of <code>φ_t(w)</code>.</strong>
-      (a) Stage shift from Softmax stall to Cube reuse (the green <code>Control</code> axis encodes parallelism/launch control pressure); (b) Cross-operator physical bottleneck space; (c) Similarity-based retrieval, adaptation under <code>D_t</code>, and diff-verified library update.
+      (a) Stage shift from Softmax stall to Cube reuse across 2D Physical Bounds, 4D Hardware Constraints, and 6D Runtime &amp; PMU axes; (b) Cross-operator physical bottleneck space; (c) Similarity-based retrieval, adaptation under <code>D_t</code>, and diff-verified library update.
     </sub>
   </p>
 </div>
