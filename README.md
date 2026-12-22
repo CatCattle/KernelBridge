@@ -9,7 +9,7 @@
   <img src="https://img.shields.io/badge/CANN--Bench-SOTA-B8533E?style=for-the-badge" alt="CANN-Bench SOTA">
   <a href="#"><img src="https://img.shields.io/badge/Technical%20Report-Paper-1F3A5F?style=for-the-badge&logo=arxiv&logoColor=white" alt="Technical Report"></a>
   <a href="#"><img src="https://img.shields.io/badge/Project%20Page-Overview-3F3F46?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page"></a>
-  <a href="https://github.com/CatCattle/KernelBridge"><img src="https://img.shields.io/badge/Code-GitHub-3F3F46?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+  <a href="https://github.com/FreedomIntelligence/KernelBridge"><img src="https://img.shields.io/badge/Code-GitHub-3F3F46?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
   <a href="source/LICENSE"><img src="https://img.shields.io/badge/License-MIT-3F3F46?style=for-the-badge" alt="License"></a>
 </p>
 
