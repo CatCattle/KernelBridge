@@ -72,11 +72,12 @@ Production neural-network operators such as **MLA Prefill**, **MLA Decode**, **G
 - **Temporal drift across iterations:** Relieving one bottleneck (e.g., Softmax vector stalls) exposes the next (e.g., Cube compute or HBM tiling). Appending raw logs triggers context compaction collapse (**94.54%** wasted overhead, **0.12%** kernel edits), while static tip libraries inject stage-mismatched advice that causes buffer overflows and correctness crashes.
 
 <div align="center">
-  <img src="assets/fig_roofline_conflict.png" alt="Cross-Workload Performance Conflict Across Four Frontier LLM Operators" width="100%">
+  <img src="assets/fig_gqa_conflict.png" alt="Per-Workload Speedup Reversal and Regime Geometric Mean Across 20 Ascend 910C GQA Workloads" width="100%">
   <p>
     <sub>
-      <strong>Cross-workload Roofline conflict across four LLM operators</strong> (<code>MLA Prefill</code>, <code>MLA Decode</code>, <code>GQA</code>, and <code>FP8 MoE</code>).
-      Each spoke is a workload; launch-, memory-, and compute-oriented specialists win in their own regime while regressing outside it.
+      <strong>Cross-workload speedup conflict on 20 Ascend 910C GQA workloads.</strong>
+      (a) Per-workload speedup reversal across Short (<code>#1–7</code>), BW (<code>#8–12</code>), and Long (<code>#13–20</code>) regimes — even at identical arithmetic intensity (<code>I = 32</code>), <code>#7</code> 4-token decode flips from <strong>3.19× vs. 0.39×</strong> to <strong>0.11× vs. 1.68×</strong> on <code>#8</code> 128-token prefill;
+      (b) Regime &amp; full-suite geometric mean showing routed specialists reach <strong>1.54×</strong> (<strong>+41.5%</strong> vs. <code>p_long</code>).
     </sub>
   </p>
 </div>
@@ -146,8 +147,8 @@ In a controlled 30-turn fork study on 20 Ascend 910C GQA workloads (starting fro
   <p>
     <sub>
       <strong>Pilot study and closed-loop external context evolution.</strong>
-      (a) Evolving Context surpasses <code>1.0×</code> at Turn 12 vs. Turn 24 for Static Context (2× faster convergence, 0 crashes);
-      (b) External store <code>K_v</code> → Fingerprint filter skipping exclusions <code>X_e</code> and ranking by <code>σ_e</code> → Bounded prompt (<code>Code p_t + State φ̄_p + Rules C_t</code>) → Code-diff verified update <code>K_v → K_{v+1}</code> via <em>Strengthen</em>, <em>Narrow</em>, <em>Retire</em>, <em>Unchanged</em>, and <em>Add</em>.
+      (a) Real-data 30-turn fork study on 910C GQA: Evolving Context surpasses <code>1.0×</code> <strong>12 turns faster</strong> than Static Flat-KB (<code>1.09×</code> at Turn 12 vs. Turn 24), with <strong>76.7%</strong> valid pass / <strong>0 fails</strong> vs. <strong>36.7%</strong> / <strong>13 fails</strong>;
+      (b) External store <code>K_v</code> → Fingerprint filter skipping exclusions <code>X_e</code> and ranking by <code>σ_e</code> → Bounded prompt (<code>Code p_t + State φ̄_p + Rules C_t</code>) with agent rewrite → Code-diff verified update <code>K_v → K_{v+1}</code> via <em>Strengthen</em>, <em>Narrow</em>, <em>Retire</em>, <em>Unchanged</em>, and <em>Add</em>.
     </sub>
   </p>
 </div>
