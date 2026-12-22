@@ -142,6 +142,18 @@ Starting from a pre-verified general fallback kernel `p_fb`, KernelBridge partit
 In a controlled 30-turn fork study on 20 Ascend 910C GQA workloads (starting from the same Turn-10 `0.48×` checkpoint with an identical 40-rule cross-operator pool), **KernelBridge** matches the active Softmax vector bottleneck on Turn 11 (`+72.0%` jump to `0.82×`), beats the vendor baseline at **Turn 12** (`1.09×`, reaching `1.20×` by Turn 17), sustains a **76.7%** valid pass rate, and incurs **0 crashes**. By contrast, Static Context stalls until **Turn 24** with **13 crashes** (7 on-chip buffer overflows + 6 numerical failures, `36.7%` pass rate). Across operators, offline evolution (`K_v → K_{v+1}`) raises held-out success by **+21.5 pp** on Ascend (`43.75% → 65.28%`) and **+13.2 pp** on CUDA (`47.22% → 60.42%`).
 
 <div align="center">
+  <img src="assets/fig_context_evolution_A3.png" alt="Closed-Loop External Context Evolution Mechanics" width="100%">
+  <p>
+    <sub>
+      <strong>Closed-loop external context evolution mechanics.</strong>
+      From external store <code>K_v</code>, the fingerprint filter queries the live state <code>φ̄_p(p_t)</code>, skips exclusions <code>X_e</code>, and ranks by <code>σ_e</code> to emit top-<em>k</em> rules <code>C_t</code> into a bounded prompt (<code>Code p_t + State φ̄_p + Rules C_t</code>) inside the parallel search loop; code-diff verified execution records <code>E_v</code> then update <code>K_v → K_{v+1}</code> via <em>Strengthen</em>, <em>Narrow</em>, <em>Retire</em>, <em>Unchanged</em>, and <em>Add</em> so the next turn matches the shifted bottleneck.
+    </sub>
+  </p>
+</div>
+
+<br>
+
+<div align="center">
   <img src="assets/fig_section4_context.png" alt="Pilot Study and Dynamic External Context Evolution" width="100%">
   <p>
     <sub>
