@@ -306,3 +306,14 @@ If you find KernelBridge useful for your research or systems work, please consid
 ## 🙏 Acknowledgements
 
 KernelBridge builds upon the open-source AI accelerator and kernel benchmarking ecosystems, including **CANN-Bench**, **FlashInfer-Bench**, **KernelBench**, **MultiKernelBench**, **Ascend C / CANN**, and **CUDA**.
+
+---
+
+## Supported by
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-supporters-dark.png">
+  <img src="assets/readme-supporters-light.png" alt="Sun Yat-sen University, CUHK-Shenzhen, Shenzhen Loop Area Institute, China Merchants Lion Rock AI Lab, AutoKernel, Shenzhen Research Institute of Big Data and Huawei" width="100%">
+</picture>
+
+[Sun Yat-sen University](https://www.sysu.edu.cn/) · [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) · [Shenzhen Loop Area Institute](https://www.slai.edu.cn/en) · [China Merchants Lion Rock AI Lab](https://lionrocklab.com/) · [AutoKernel](https://autokernel.cn/) · [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en) · [Huawei](https://www.huawei.com/en/)
