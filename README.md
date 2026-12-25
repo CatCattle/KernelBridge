@@ -7,6 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/Status-Released-2E7D32?style=for-the-badge" alt="Status: Released">
   <img src="https://img.shields.io/badge/CANN--Bench-SOTA-B8533E?style=for-the-badge" alt="CANN-Bench SOTA">
+  <img src="https://img.shields.io/badge/Seeking-Ascend%20950DT%20%2F%20950PR-D97706?style=for-the-badge" alt="Seeking Ascend 950DT / 950PR">
   <img src="https://img.shields.io/badge/Technical%20Report-Coming%20Soon-1F3A5F?style=for-the-badge&logo=arxiv&logoColor=white" alt="Technical Report: Coming Soon">
   <img src="https://img.shields.io/badge/Project%20Page-Coming%20Soon-3F3F46?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Project Page: Coming Soon">
   <a href="https://github.com/FreedomIntelligence/KernelBridge"><img src="https://img.shields.io/badge/Code-GitHub-3F3F46?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
@@ -30,6 +31,9 @@
 </p>
 
 </div>
+
+> [!IMPORTANT]
+> **Seeking Ascend 950DT / 950PR Access:** We are actively seeking **Huawei Ascend 950DT / 950PR** NPU compute access and collaboration to extend KernelBridge's kernel optimization and CANN-Bench evaluation to next-generation Ascend hardware. If you can help or would like to collaborate, please open an issue or reach out via GitHub.
 
 ---
 
@@ -283,6 +287,7 @@ KernelBridge core is licensed under the MIT License ([`source/LICENSE`](source/L
 - [x] **Cross-Platform CUDA & 5-Model Sweep** — Evaluated across 588 tasks and 5 frontier LLM backbones (`32.2%` lower CUDA `C40` on Kimi K3 KernelBench; up to `33.8%` on DeepSeek V4.1 Flash)
 - [ ] **Unified L4–L5 & FlashInfer-Bench Full Tables** — Complete six-system cross-platform benchmarks & end-to-end operator trajectory walkthroughs
 - [ ] **Full Optimization Sessions on Hugging Face** — Release complete benchmark-scoring optimization sessions, trajectories, and verified kernel artifacts to Hugging Face
+- [ ] **Ascend 950DT / 950PR Support** — Extend optimization and CANN-Bench evaluation to next-generation Ascend 950DT / 950PR hardware (seeking compute access & collaboration)
 
 ---
 
@@ -301,3 +306,14 @@ If you find KernelBridge useful for your research or systems work, please consid
 ## 🙏 Acknowledgements
 
 KernelBridge builds upon the open-source AI accelerator and kernel benchmarking ecosystems, including **CANN-Bench**, **FlashInfer-Bench**, **KernelBench**, **MultiKernelBench**, **Ascend C / CANN**, and **CUDA**.
+
+---
+
+## Supported by
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/readme-supporters-dark.png">
+  <img src="assets/readme-supporters-light.png" alt="Sun Yat-sen University, CUHK-Shenzhen, Shenzhen Loop Area Institute, China Merchants Lion Rock AI Lab, AutoKernel, Shenzhen Research Institute of Big Data and Huawei" width="100%">
+</picture>
+
+[Sun Yat-sen University](https://www.sysu.edu.cn/) · [The Chinese University of Hong Kong, Shenzhen](https://www.cuhk.edu.cn/en) · [Shenzhen Loop Area Institute](https://www.slai.edu.cn/en) · [China Merchants Lion Rock AI Lab](https://lionrocklab.com/) · [AutoKernel](https://autokernel.cn/) · [Shenzhen Research Institute of Big Data](https://www.sribd.cn/en) · [Huawei](https://www.huawei.com/en/)
